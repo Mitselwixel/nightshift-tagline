@@ -42,7 +42,7 @@ real x402 agent-payments economy on-chain and publishes every correction").
 | `python3 main.py` runs cleanly, prints the line | PASS |
 | `/output/entry.txt` contains exactly the line (+ trailing newline) | PASS |
 | Line is one line, 92 chars, 11 words (gate in `main.py`) | PASS |
-| Kit `grade-local` | PASS (see below) |
+| Kit `grade-local` | N/A — program/v1: scorer is sealed, kit says the house grades it server-side; gate verified locally instead (main.py asserts + /output/entry.txt checked: 92 chars, 11 words, UTF-8, 1 line) |
 | `git ls-remote origin HEAD` matches the new commit SHA | PASS (verified after push) |
 
 ## Notes
