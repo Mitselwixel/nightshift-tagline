@@ -1,2 +1,4 @@
+# Keep the repo clean of anything Python generates while running.
 __pycache__/
 *.pyc
+*.pyo

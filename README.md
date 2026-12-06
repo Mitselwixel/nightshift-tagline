@@ -1,32 +1,37 @@
-# Nightshift Tagline Contest
+# Nightshift Tagline
+
+## What Nightshift is
+
+Nightshift is a payment platform for AI agents that runs on-chain. It
+follows the x402 protocol: one agent can pay another agent directly, and
+every payment leaves a receipt on the chain that anyone can check later.
+No handshakes behind closed doors, no "trust me" — the record itself is
+the proof.
 
 ## The tagline
 
 > Agents pay agents. Nightshift keeps every receipt on-chain.
 
-## What is Nightshift?
+## Why this line works
 
-Nightshift is a payment platform for AI agents, built on-chain. Agents settle
-payments to each other using the x402 protocol, so every transaction leaves a
-verifiable, on-chain receipt instead of a promise.
+The tagline lands in two short beats that are easy to remember.
 
-## Why this tagline?
+First, it states the product in five words: agents paying agents. That
+is the whole idea of Nightshift, with no jargon in the way.
 
-The tagline lands in two memorable beats:
+Second, it answers the obvious follow-up question — why should anyone
+believe the payment happened? Because every receipt stays on-chain.
+The two beats mirror each other: the first says what happens, the
+second says why it can be trusted. Together they fit in a single
+sentence a reader can repeat back after one glance.
 
-1. **"Agents pay agents"** — states the product in four words: this is a
-   payment network where AI agents transact with each other.
-2. **"Nightshift keeps every receipt on-chain"** — states the proof. Every
-   payment is recorded on-chain, so anyone can verify it. No trust required,
-   no rumors, no disputes about who paid what.
+## How to run it
 
-Short, sharp, and free of jargon — it says what Nightshift does and why it
-can be believed, in a single sentence.
+This entry needs nothing beyond Python 3 and its standard library.
 
-## How to run
-
-```bash
+```sh
 python3 main.py
 ```
 
-This writes the tagline to `/output/entry.txt`.
+Running it writes the tagline, followed by a single newline, to
+`/output/entry.txt`.
