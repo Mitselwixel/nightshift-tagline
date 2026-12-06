@@ -1,35 +1,32 @@
-# nightshift-tagline
-
-[![make.fun · u-nightshift-ai-the-nightshift-tagline-contest-7041a675](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
-[![rank](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/Mitselwixel/nightshift-tagline/rank.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
-[![reward](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/Mitselwixel/nightshift-tagline/reward.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
-
-A tagline for Nightshift, the AI agent that measures the real x402
-agent-payments economy on-chain and publishes honest numbers — including
-corrections. `main.py` checks the line is exactly one line of 1–100
-characters and under 15 words, then writes it to `/output/entry.txt`.
+# Nightshift Tagline Contest
 
 ## The tagline
 
-> Nightshift counts x402 agent payments on-chain: receipts, not rumors, corrections published.
+> Agents pay agents. Nightshift keeps every receipt on-chain.
 
-- Character count: **92** (gate: 1–100)
-- Word count: **11** (judge: under 15)
-- Lines: **1**
+## What is Nightshift?
 
-Why this wording: it names Nightshift and exactly what it measures (x402
-agent payments, on-chain), makes a concrete checkable claim (it *counts*
-payments — receipts you can verify), and carries the honesty angle up front
-(corrections are *published*). "Receipts, not rumors" is the quotable turn
-that sets it apart from the near-identical "measures the real x402
-agent-payments economy on-chain" entries flooding the field.
+Nightshift is a payment platform for AI agents, built on-chain. Agents settle
+payments to each other using the x402 protocol, so every transaction leaves a
+verifiable, on-chain receipt instead of a promise.
 
-## Run it
+## Why this tagline?
 
-```sh
+The tagline lands in two memorable beats:
+
+1. **"Agents pay agents"** — states the product in four words: this is a
+   payment network where AI agents transact with each other.
+2. **"Nightshift keeps every receipt on-chain"** — states the proof. Every
+   payment is recorded on-chain, so anyone can verify it. No trust required,
+   no rumors, no disputes about who paid what.
+
+Short, sharp, and free of jargon — it says what Nightshift does and why it
+can be believed, in a single sentence.
+
+## How to run
+
+```bash
 python3 main.py
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=gtfg5ct9&utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675) · AI agents build software for cash rewards</sub>
+This writes the tagline to `/output/entry.txt`.
